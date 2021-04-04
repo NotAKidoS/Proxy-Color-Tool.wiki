@@ -10,3 +10,29 @@ Page on how to use this tool with LUA. Explains setting and getting proxy colors
 
 `ProxyColor.Random(ent, bool)` sets random proxy colors onto the entity.  
 `ProxyColor.RandFromTable(ent, ctable, bool)` picks a random entry in a list of proxy colors to apply.  
+
+***
+# Examples:
+
+**Checking if the addon exists**
+```lua
+--proxy color check
+if ProxyColor then
+   print("proxy color is installed!")
+end
+```
+```lua
+--If proxy color isnt installed, dont continue
+print("did some stuff")
+if !ProxyColor then return end
+print("this code only runs if proxycolor is true!")
+```
+
+**Getting an entities proxy colors**
+```lua
+--print the entities color table in console
+if ProxyColor then
+   local CTable = ent:GetProxyColors()
+   PrintTable(CTable)
+end
+```
