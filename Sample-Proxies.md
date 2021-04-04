@@ -1,4 +1,4 @@
-##### [Proxies](https://developer.valvesoftware.com/wiki/Proxies) are .vmt code that allows manipulating the properties of a material.  
+###### [Proxies](https://developer.valvesoftware.com/wiki/Proxies) are .vmt code that allows manipulating the properties of a material.  
  
 ***
 
