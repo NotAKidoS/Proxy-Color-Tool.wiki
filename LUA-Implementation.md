@@ -1,2 +1,7 @@
-`ProxyColor` can be checked to see if the addon is installed.
+Page on how to use this tool with LUA. Explains setting and getting proxy colors as well as some other neat functions.
 
+***
+
+`ProxyColor` can be checked to see if the addon is installed.
+`ent:GetProxyColor()` returns the entities applied proxy colors.
+`ent:SetProxyColor(ctable)` sets the entities applied proxy colors.
