@@ -152,3 +152,6 @@ else
    print("install Proxy Color Tool for proper colors on this entity")
 end
 ```
+
+### It even works in model previews!
+![showcase of proxy colors working in a clientside only menu](https://raw.githubusercontent.com/NotAKidOnSteam/Proxy-Color-Tool/master/ClientsideMenuPreview.gif)
