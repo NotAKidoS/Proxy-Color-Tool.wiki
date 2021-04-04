@@ -1,10 +1,14 @@
-[Proxies](https://developer.valvesoftware.com/wiki/Proxies) are .vmt code that allows manipulating the properties of a material.  
+##### [Proxies](https://developer.valvesoftware.com/wiki/Proxies) are .vmt code that allows manipulating the properties of a material.  
  
+***
+
 `ColorSlot1` is the proxy used, in this case, *Slot 1*.  
 `name` is the string to be displayed ingame.  
 `fcolor` the internal default vector color used on this material.  
 `resultVar` is where the vector color will be used, most cases used to set `$color2`, but can also be used with `$phongtint` to tint phong or even `$envmaptint` to control the envmap reflections.  
-  
+
+***
+
 Each .vmt needs it own Proxy from 1 to 7. As Examples:  
 ```c
 Proxies 
