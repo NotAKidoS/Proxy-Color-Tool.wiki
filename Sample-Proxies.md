@@ -9,7 +9,18 @@
 
 ***
 
-Each .vmt needs it own Proxy from 1 to 7. As Examples:  
+**Each .vmt can have its own proxy from 1 to 7:**
+There are 7 total proxies included with this tool. 
+* ColorSlot1
+* ColorSlot2
+* ColorSlot3
+* ColorSlot4
+* ColorSlot5
+* ColorSlot6
+* ColorSlot7  
+  
+Treat each one like a "slot". You **can have** two or more of the same proxy on one model, but the _name_ argument will be overridden by the last loaded one.  
+You may also have **two or more** proxies in one vmt. Example: **ColorSlot1** sets `$color2` and **ColorSlot2** sets `$envmaptint`.
 ```c
 Proxies 
 {
@@ -21,9 +32,10 @@ Proxies
 		}
 }
 ```
+
 ***
 
-a .vmt that change a car bumper color using *_Slot 1_*:
+**A .vmt that change a car bumper color using *_Slot 1_*:**
 ```c
 Proxies 
 {
@@ -35,8 +47,8 @@ Proxies
 		}
 }
 ```
-***
-On the same model, a different .vmt that changes the rims colors using *_Slot 2_*:
+
+**On the same model, a different .vmt that changes the rims colors using *_Slot 2_*:**
 ```c
 Proxies 
 {
