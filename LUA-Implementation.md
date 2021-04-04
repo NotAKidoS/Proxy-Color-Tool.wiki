@@ -36,5 +36,13 @@ if ProxyColor then
    PrintTable(CTable)
 end
 ```
+```lua
+--print the entities color table in console
+if ProxyColor then
+   if ent:GetProxyColors() then
+      print("this model has proxy colors")
+   end
+end
+```
 
 not done- its easter so busy
