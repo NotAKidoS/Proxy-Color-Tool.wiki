@@ -1,4 +1,4 @@
-###### Page on how to use this tool with LUA. Explains setting and getting proxy colors as well as some other neat functions.
+###### Page on how to use this tool with LUA. Setting and getting proxy colors as well as some other neat functions. Might be too much for such simple stuff...
 
 ***
 
