@@ -20,22 +20,28 @@ There are 7 total proxies included with this tool.
 * ColorSlot7  
   
 Treat each one like a "slot". You **can have** two or more of the same proxy on one model, but the _name_ argument will be overridden by the last loaded one.  
-You may also have **two or more** proxies in one vmt. Example: **ColorSlot1** sets `$color2` and **ColorSlot2** sets `$envmaptint`.
+You may also have **two or more** proxies in one vmt. Example: **ColorSlot1** sets `$color2` and **ColorSlot2** sets `$envmaptint`:  
 ```c
 Proxies 
 {
-	"ColorSlot6" // use the 6th color slot
+	"ColorSlot1" // use the 1st color slot
 		{
-		name "Color Name" // ID Name (displayed in the proxy color swep)
+		name "Color" // ID Name (displayed in the proxy color swep)
 		fcolor "0.111 0.512 0.337" // default color vector (RGB)
 		resultVar $color2 // tint $color2 parameter
+		}
+	"ColorSlot2" // use the 2nd color slot
+		{
+		name "Reflection Color" // ID Name (displayed in the proxy color swep)
+		fcolor "0.1 0.1 0.1" // default color vector (RGB)
+		resultVar $envmaptint // set $envmaptint parameter
 		}
 }
 ```
 
 ***
 
-**A .vmt that change a car bumper color using *_Slot 1_*:**
+**Most common is set each slot as a separated .vmt, as example a .vmt that change a car bumper color using *_Slot 1_*:**
 ```c
 Proxies 
 {
@@ -69,7 +75,7 @@ Proxies
 "VextexLitGeneric" {
 $model "1" // this texture is made for models, and not menu
 $nodecal "0" // allow decals by default
-$nocull "0" // render just the face outside, set 1 to also render the "inside" of the mesh
+$nocull "0" // render just the face frontside, set 1 to also render the "inside" of the mesh
 $halflambert "0" // halflambert shading
 $phongdisablehalflambert "1" // force disable halflambert, use with $halflambert 0
 $blendtintcoloroverbase "1" // where to tint. 0 is under $basetexture. 1 is over the $basetexture (float 0 to 1)
@@ -78,8 +84,8 @@ $surfaceprop "metal" // control the decal and sound on hit
 
 $color2 " [ 1 1 1 ] " // Default diffuse color vector used when the addon is missing
 
-$basetexture "engine/rendertarget256" // Engine default white texture
-$bumpmap "dev/flat_normal" // Engine default normalmap
+$basetexture "shared/generic_base"
+$bumpmap "shared/generic_normal"
 
 $phongboost "10"
 $phongexponent "3"
