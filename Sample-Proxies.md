@@ -48,7 +48,7 @@ Proxies
 }
 ```
 
-**On the same model, a different .vmt that changes the rims colors using *_Slot 2_*:**
+**On the same model, a different .vmt that changes the rims colors using *_Slot 2_*:**  
 ```c
 Proxies 
 {
@@ -60,3 +60,59 @@ Proxies
 		}
 }
 ```
+
+***
+
+### A Full example of .vmt  
+**On the same model, into a single .vmt Color **([Albedo](https://developer.valvesoftware.com/wiki/Albedo))** on *_Slot 5_*, **[Phong](https://developer.valvesoftware.com/wiki/$phong)** using *_Slot 6_* and Reflections **([EnvMap](https://developer.valvesoftware.com/wiki/$envmap))** at *_Slot 7_*:**  
+```c
+"VextexLitGeneric" {
+$model "1" // this texture is made for models, and not menu
+$nodecal "0" // allow decals by default
+$nocull "0" // render just the face outside, set 1 to also render the "inside" of the mesh
+$halflambert "0" // halflambert shading
+$phongdisablehalflambert "1" // force disable halflambert, use with $halflambert 0
+$blendtintcoloroverbase "1" // where to tint. 0 is under $basetexture. 1 is over the $basetexture (float 0 to 1)
+$rimlight "0" // rimlight disabled
+$surfaceprop "metal" // control the decal and sound on hit
+
+$color2 " [ 1 1 1 ] " // Default diffuse color vector used when the addon is missing
+
+$basetexture "engine/rendertarget256" // Engine default white texture
+$bumpmap "dev/flat_normal" // Engine default normalmap
+
+$phongboost "10"
+$phongexponent "3"
+$phongtint " [ 1 1 1 ] " // Default phong color vector (fallback)
+$phongfresnelranges " [ .1 1.8 2 ] " // works as XYZ intensity vectors
+
+$envmap "env_cubemap" // Uses the map generated cubemaps
+$envmaptint " [ .1 .1 .1 ] " // Default "reflection" color vector (fallback)
+$envmapfresnel ".91" // optional, overrides "$phongfresnelranges" for reflection fresnel
+
+Proxies 
+	{
+	"ColorSlot5"
+		{
+		name "Albedo Color" // tint the $basetexture
+		fcolor "1 1 1" // Source Default color is White
+		resultVar $color2
+		}
+	"ColorSlot6"
+		{
+		name "Phong Color" // Tint Phong
+		fcolor "0.325490196 0.333333337 0.478431373"
+		resultVar $phongtint
+		}
+	"ColorSlot7"
+		{
+		name "EnvMap Color" // Reflections
+		fcolor "0.1 0.1 0.1"
+		resultVar $envmaptint
+		}
+	}
+}
+```
+As result you can get some pearly, iridescent, or even non-photorealistic effects:  
+| ![Result1](https://media.discordapp.net/attachments/432769633976582144/828787588457955348/rp_singularity_c170000.jpg?width=500&height=350) | ![Result2](https://media.discordapp.net/attachments/432769633976582144/828787591401832458/rp_singularity_c170001.jpg?width=500&height=350)
+| -------- | -------- |
