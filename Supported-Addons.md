@@ -5,7 +5,7 @@
 | ------------- |  ------------- |
 | [2013 Ford Police Interceptor Sedan](https://steamcommunity.com/sharedfiles/filedetails/?id=2075396899)  | [Super's Cars - 2020 Audi RS6 Avant](https://steamcommunity.com/sharedfiles/filedetails/?id=2113101537)  |
 
-| ![splatoon - custom hairstyles pack](https://steamuserimages-a.akamaihd.net/ugc/1658980322413484975/8A701EB38EC850244C9445E9198163295487681C/)  | ![Fall Guys Ragdoll and Props](https://steamuserimages-a.akamaihd.net/ugc/1493460729448170269/84EEC426FEC4D7F92F8625E43A7AAB3E87B2E973/)  |
+| ![splatoon - custom hairstyles pack](https://steamuserimages-a.akamaihd.net/ugc/1658980322413484975/8A701EB38EC850244C9445E9198163295487681C/)  | ![Fall Guys Ragdoll and Props](https://steamuserimages-a.akamaihd.net/ugc/1758072603529772140/B2D7EF5F49C39971534EF1E61DB86513485BBD19/?imw=515&imh=515&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)  |
 | ------------- | ------------- |
 | [splatoon - custom hairstyles pack](https://steamcommunity.com/sharedfiles/filedetails/?id=2071672800)  | [Fall Guys Ragdoll and Props](https://steamcommunity.com/sharedfiles/filedetails/?id=2204883142)  |
 
